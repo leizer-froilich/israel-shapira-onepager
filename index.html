@@ -675,6 +675,11 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
   .gets__n{font-size:2.2rem;top:18px;left:18px}
 }
 
+/* one line about the networking day, just before contact */
+.netline{margin:0;padding:22px var(--side);text-align:center;background:hsl(var(--paper));color:hsl(var(--stone));font-size:clamp(15px,1.1vw,17px);border-top:1px solid hsl(var(--forest)/.1)}
+.netline a{color:hsl(var(--rust));font-weight:700;white-space:nowrap}
+.netline a:hover{text-decoration:underline}
+
 /* WhatsApp: bottom right */
 .wa{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:10px}
 .wa a{width:66px;height:66px;display:block;transition:transform .3s}
@@ -755,7 +760,6 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
     <a href="#why">למה דרכי</a>
     <a href="#process">איך זה עובד</a>
     <a href="#field">תוצאות</a>
-    <a href="#network">נטוורקינג</a>
     <a href="#about">נעים להכיר</a>
     <a href="#contact">צור קשר</a>
   </nav>
@@ -768,7 +772,6 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
   <a href="#why">למה דרכי</a>
   <a href="#process">איך זה עובד</a>
   <a href="#field">תוצאות</a>
-  <a href="#network">נטוורקינג</a>
   <a href="#about">נעים להכיר</a>
   <a href="#contact">צור קשר</a>
 </nav>
@@ -841,7 +844,7 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
   <div class="why__grid">
     <div class="why__intro">
       <h2 class="rv">קשה להגיע אליהם.<br><em>אני כבר שם.</em></h2>
-      <p class="lead rv d1" style="color:hsl(var(--stone))">רוב הציבור החרדי לא רואה טלוויזיה, לא גולש באינטרנט פתוח<br>ולא נחשף למודעות ברשתות. פרסום רגיל פשוט לא מגיע אליו.</p>
+      <p class="lead rv d1" style="color:hsl(var(--stone))">הקהל החרדי צורך תוכן בערוצים משלו,<br>ופרסום רגיל פשוט לא מגיע אליו.</p>
       <div class="chips rv d2">
         <span class="chip"><i><img class="ic3" src="assets/icons/cabin.png" alt="אייקון צימר" aria-hidden="true" loading="lazy"></i>צימרים ווילות</span>
         <span class="chip"><i><img class="ic3" src="assets/icons/ferris.png" alt="אייקון גלגל ענק" aria-hidden="true" loading="lazy"></i>אטרקציות ופארקים</span>
@@ -850,7 +853,7 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
       </div>
     </div>
     <div class="why__list">
-      <div class="wi rv"><span class="n">01</span><div><h3>אני בערוצים שהם קוראים</h3><p>הקהל צורך תוכן בערוצי ווטסאפ, בקבוצות ובערוץ בנטפרי<br>(הסינון שדרכו גולש רוב הציבור החרדי). שם אני מפרסם.</p></div></div>
+      <div class="wi rv"><span class="n">01</span><div><h3>אני בערוצים שהם קוראים</h3><p>הקהל צורך תוכן בערוצי ווטסאפ, בקבוצות ובערוץ בנטפרי<br>(אינטרנט מסונן). שם אני מפרסם.</p></div></div>
       <div class="wi rv d1"><span class="n">02</span><div><h3>100,000 עוקבים</h3><p>כל סרטון שאני מעלה יוצא לכל הערוצים יחד:</p><ul class="reach" aria-label="הערוצים">
         <li><img class="ic3" src="assets/icons/whatsapp.png" alt="אייקון ווטסאפ" aria-hidden="true" loading="lazy">ווטסאפ</li><li><img class="ic3" src="assets/icons/drop.png" alt="אייקון טיפת מים" aria-hidden="true" loading="lazy">נטפרי</li><li><img class="ic3" src="assets/icons/youtube.png" alt="אייקון יוטיוב" aria-hidden="true" loading="lazy">יוטיוב</li><li><img class="ic3" src="assets/icons/instagram.png" alt="אייקון אינסטגרם" aria-hidden="true" loading="lazy">אינסטגרם</li><li><img class="ic3" src="assets/icons/tiktok.png" alt="אייקון טיקטוק" aria-hidden="true" loading="lazy">טיקטוק</li><li><img class="ic3" src="assets/icons/facebook.png" alt="אייקון פייסבוק" aria-hidden="true" loading="lazy">פייסבוק</li>
       </ul></div></div>
@@ -919,36 +922,6 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
   </div>
 </section>
 
-<!-- ================= NETWORK ================= -->
-<section class="network" id="network">
-  <div class="disc" id="disc">
-    <img class="disc__bg" src="assets/img/network-hiker.jpg" alt="מטייל עם תרמיל על רכס, מביט אל עמק ירוק" loading="lazy">
-    <div class="disc__word" id="discWord" aria-hidden="true">נטוורקינג</div>
-    <img class="disc__fg" id="discFg" src="assets/img/network-hiker-cut.png" alt="מטייל עומד על רכס" aria-hidden="true" loading="lazy">
-  </div>
-  <div class="net__body">
-    <svg class="topo" viewBox="0 0 800 600" aria-hidden="true"><use href="#topo"/></svg>
-    <div class="net__intro">
-      <h2 class="net__h rv">יום נטוורקינג<br><em>בשטח.</em></h2>
-      <p class="lead net__lead rv d1">סיור משותף בשטח עם בעלי עסקים מתחומים שונים, והרבה זמן להכיר, לדבר ולסגור עבודות.</p>
-      <a class="btn btn-rust net__cta rv d2" href="#contact" data-pick="יום נטוורקינג">לשריון מקום ביום הבא</a>
-    </div>
-    <ul class="net__list">
-      <li class="rv"><i><img class="ic3" src="assets/icons/compass.png" alt="אייקון מצפן" aria-hidden="true" loading="lazy"></i><b>פעם בשבועיים</b><span>בימי שלישי</span></li>
-      <li class="rv d1"><i><img class="ic3" src="assets/icons/clock.png" alt="אייקון שעון" aria-hidden="true" loading="lazy"></i><b>9:00-17:00</b><span>יום שלם בשטח</span></li>
-      <li class="rv d2"><i><img class="ic3" src="assets/icons/pin.png" alt="אייקון סמן מיקום" aria-hidden="true" loading="lazy"></i><b>כל פעם במקום אחר</b><span>ברחבי הארץ</span></li>
-      <li class="rv"><i><img class="ic3" src="assets/icons/people.png" alt="אייקון אנשים" aria-hidden="true" loading="lazy"></i><b>מ-280 ₪ ליום</b><span>בחבילה של 5 ימים</span></li>
-      <li class="rv d1 story"><i><img class="ic3" src="assets/icons/check.png" alt="אייקון וי" aria-hidden="true" loading="lazy"></i><b>אינסטלטור ויקב</b><span>באחד הימים האחרונים אינסטלטור סגר עבודה עם יקב. עסקה של כ-30,000 ₪.</span></li>
-      <li class="rv d2 story"><i><img class="ic3" src="assets/icons/chat.png" alt="אייקון בועת שיחה" aria-hidden="true" loading="lazy"></i><b>שף ומשתתף</b><span>באותו יום שף סגר אירוע עם אחד המשתתפים, גם כן סביב 30,000 ₪.</span></li>
-    </ul>
-  </div>
-  <svg class="ccut" viewBox="0 0 1440 250" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 70C210 10 420 150 700 120S1150 6 1440 64" fill="none" stroke="hsl(var(--sage))" stroke-opacity=".45" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
-    <path d="M0 110C220 50 430 190 710 160S1160 46 1440 104" fill="none" stroke="hsl(var(--cream))" stroke-opacity=".45" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
-    <path d="M0 150C230 90 440 230 720 200S1170 86 1440 144V250H0Z" fill="hsl(var(--cream))"/>
-  </svg>
-</section>
-
 <!-- ================= ABOUT ================= -->
 <section class="about" id="about">
   <svg class="topo" viewBox="0 0 800 600" aria-hidden="true"><use href="#topo"/></svg>
@@ -959,7 +932,6 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
       <p class="lead rv d1">מדריך טיולים מוסמך, עשר שנים בשטח.<br>אני מטייל בכל הארץ, מצלם ומספר לקהילה שלי איפה שווה לנפוש.</p>
       <ul class="creds">
         <li class="rv"><span class="ic"><img class="ic3" src="assets/icons/compass.png" alt="אייקון מצפן" aria-hidden="true" loading="lazy"></span><span><b>מדריך טיולים מוסמך</b><span>בוגר מכללת ירושלים, מכללת וינגייט, מכללת הרצוג והאוניברסיטה העברית</span></span></li>
-        <li class="rv d1"><span class="ic"><img class="ic3" src="assets/icons/mic.png" alt="אייקון מיקרופון" aria-hidden="true" loading="lazy"></span><span><b>מופיע בתקשורת</b><span class="media"><img src="assets/logos/kan11-mono.svg" alt="כאן 11" loading="lazy"><img src="assets/logos/reshet13-mono.svg" alt="רשת 13" loading="lazy"></span></span></li>
       </ul>
       <p class="quote rv">"המטרה שלי פשוטה:<br>שכל משפחה חרדית תכיר את הארץ,<br>ושכל מקום טוב בארץ יכיר את המשפחות האלה."</p>
     </div>
@@ -980,6 +952,8 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
 </section>
 
 <!-- ================= CONTACT ================= -->
+<p class="netline">יש גם יום נטוורקינג לבעלי עסקים בתיירות. <a href="https://wa.me/972547965608?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%99%D7%95%D7%9D%20%D7%94%D7%A0%D7%98%D7%95%D7%95%D7%A8%D7%A7%D7%99%D7%A0%D7%92" target="_blank" rel="noopener">לפרטים בוואטסאפ →</a></p>
+
 <section class="contact" id="contact">
   <svg class="topo" viewBox="0 0 800 600" aria-hidden="true"><use href="#topo"/></svg>
   <div class="contact__grid">
@@ -1003,7 +977,7 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
         <div class="dd" id="dd">
           <button type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="ddLbl ddVal"><span id="ddVal" class="ph">בחרו מהרשימה</span><svg><use href="#i-down"/></svg></button>
           <ul role="listbox" aria-labelledby="ddLbl">
-            <li role="option" aria-selected="false">אטרקציה</li><li role="option">מלון או בית הארחה</li><li role="option">צימר או וילה</li><li role="option">מתחם אירוח</li><li role="option">יום נטוורקינג</li><li role="option">אחר</li>
+            <li role="option" aria-selected="false">אטרקציה</li><li role="option">מלון או בית הארחה</li><li role="option">צימר או וילה</li><li role="option">מתחם אירוח</li><li role="option">אחר</li>
           </ul>
           <input type="hidden" name="type" id="ddInput" value="">
         </div>
@@ -1020,7 +994,7 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
   <div class="foot">
     <div>
       <a href="#top" class="logo"><img src="assets/img/avatar.jpg" alt="איור של ישראל שפירא" width="44" height="44"><span><b>ישראל שפירא</b><small>חוקר. מטייל. משפיע.</small></span></a>
-      <p>מקדם צימרים, וילות ואטרקציות מול הציבור החרדי, ומארגן ימי נטוורקינג לבעלי עסקים.</p>
+      <p>מקדם צימרים, וילות ואטרקציות מול הציבור החרדי.</p>
       <div class="socials">
         <a href="https://youtube.com/channel/UCOkbVLgjU1xOhOZoKdm82cA" target="_blank" rel="noopener" aria-label="יוטיוב"><img class="ic3" src="assets/icons/youtube.png" alt="אייקון יוטיוב" aria-hidden="true" loading="lazy"></a>
         <a href="https://instagram.com/israel_shapira_travels" target="_blank" rel="noopener" aria-label="אינסטגרם"><img class="ic3" src="assets/icons/instagram.png" alt="אייקון אינסטגרם" aria-hidden="true" loading="lazy"></a>
@@ -1030,7 +1004,7 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
       </div>
     </div>
     <div><h4>ניווט</h4><ul><li><a href="#why">למה דרכי</a></li><li><a href="#process">איך זה עובד</a></li><li><a href="#field">תוצאות</a></li><li><a href="#about">נעים להכיר</a></li></ul></div>
-    <div><h4>מה אני מציע</h4><ul><li><a href="#process">קידום מקומות תיירות</a></li><li><a href="#network">יום נטוורקינג בשטח</a></li></ul></div>
+    <div><h4>מה אני מציע</h4><ul><li><a href="#process">קידום מקומות תיירות</a></li></ul></div>
     <div><h4>יצירת קשר</h4><ul><li><a href="https://wa.me/972547965608" target="_blank" rel="noopener">ווטסאפ</a></li><li><a href="tel:+972547965608" dir="ltr">054-7965608</a></li><li><a href="mailto:7115039@gmail.com" dir="ltr">7115039@gmail.com</a></li></ul></div>
   </div>
   <div class="legal">
@@ -1152,17 +1126,6 @@ const heroInner = $('#heroInner'), heroBg = $('#heroBg');
 const tcards = $$('.vcard'), tiul = $('#tiul'), tBg = $('.tiul__bg'), tFg = $('.tiul__fg'), tHead = $('.tiul__head');
 const procWrap = $('[data-pin="process"]'), stepsEl = $$('.step'), procImgs = $$('.proc__visual img');
 const fieldWrap = $('#fieldWrap'), track = $('#fieldTrack');
-const disc = $('#disc'), discWord = $('#discWord'), discFg = $('#discFg'), discBg = $('.disc__bg');
-/* the word fills the width edge to edge, and its ר sits right behind the hiker */
-let discDx = 0;
-const fitDisc = () => {
-  const t = discWord.firstChild; discWord.style.fontSize = '100px';
-  const W = disc.clientWidth; const all = document.createRange(); all.selectNodeContents(discWord); discWord.style.fontSize = (100 * W * .985 / Math.max(1, all.getBoundingClientRect().width)) + 'px';
-  const i = t.textContent.indexOf('ר'), rg = document.createRange(); rg.setStart(t, i); rg.setEnd(t, i + 1);
-  const rr = rg.getBoundingClientRect(), wr = discWord.getBoundingClientRect();
-  discDx = Math.max(-W * .08, Math.min(W * .08, W / 2 - (rr.left - wr.left + rr.width / 2)));
-};
-fitDisc(); addEventListener('resize', fitDisc); if (document.fonts) document.fonts.ready.then(fitDisc);
 
 const sizeField = () => {
   if (!isDesk()){ fieldWrap.style.height = ''; return; }
@@ -1185,11 +1148,6 @@ function frame(){
     tHead.style.translate = `0 ${(tp-.5)*-20}vh`;
     tBg.style.transform = `translate3d(0,${(tp-.5)*22}%,0) scale(1.04)`;
     tFg.style.transform = `translate3d(0,${(.5-tp)*8}vw,0)`;
-    /* network: word sinks behind the hiker, layers drift at different speeds */
-    const dr = disc.getBoundingClientRect(); const dp = clamp((vh - dr.top) / (vh + dr.height));
-    discWord.style.transform = `translate3d(${discDx}px,calc(-50% + ${(dp-.5)*12}vh),0)`;
-    discBg.style.transform = `translate3d(0,${(dp-.5)*-6 - 7}%,0) scale(1.18)`;
-    discFg.style.transform = `translate3d(0,${(dp-.5)*-6 - 7}%,0) scale(1.18)`;
   }
 
   if (isDesk()){
