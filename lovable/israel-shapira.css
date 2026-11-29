@@ -660,6 +660,11 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
   .gets__n{font-size:2.2rem;top:18px;left:18px}
 }
 
+/* one line about the networking day, just before contact */
+.netline{margin:0;padding:22px var(--side);text-align:center;background:hsl(var(--paper));color:hsl(var(--stone));font-size:clamp(15px,1.1vw,17px);border-top:1px solid hsl(var(--forest)/.1)}
+.netline a{color:hsl(var(--rust));font-weight:700;white-space:nowrap}
+.netline a:hover{text-decoration:underline}
+
 /* WhatsApp: bottom right */
 .wa{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:10px}
 .wa a{width:66px;height:66px;display:block;transition:transform .3s}

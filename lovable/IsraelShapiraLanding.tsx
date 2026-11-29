@@ -11,7 +11,7 @@ import "@/styles/israel-shapira.css";
   - public/fonts/*.woff2 (almoni + almoni-tzar, licensed, from the web-design skill font library)
   - public/assets/img/* and public/assets/video/* (Magnific licensed photos + client reels)
   - index.html: <html lang="he" dir="rtl">
-  TODO: replace 972000000000 / 050-000-0000 with Israel's phone; connect the form to Supabase or email.
+  Contact: 054-7965608 · wa.me/972547965608 · 7115039@gmail.com. The form opens WhatsApp with the details (nothing is stored).
 */
 
 export default function IsraelShapiraLanding() {
@@ -118,17 +118,6 @@ const heroInner = $('#heroInner'), heroBg = $('#heroBg');
 const tcards = $$('.vcard'), tiul = $('#tiul'), tBg = $('.tiul__bg'), tFg = $('.tiul__fg'), tHead = $('.tiul__head');
 const procWrap = $('[data-pin="process"]'), stepsEl = $$('.step'), procImgs = $$('.proc__visual img');
 const fieldWrap = $('#fieldWrap'), track = $('#fieldTrack');
-const disc = $('#disc'), discWord = $('#discWord'), discFg = $('#discFg'), discBg = $('.disc__bg');
-/* the word fills the width edge to edge, and its ר sits right behind the hiker */
-let discDx = 0;
-const fitDisc = () => {
-  const t = discWord.firstChild; discWord.style.fontSize = '100px';
-  const W = disc.clientWidth; const all = document.createRange(); all.selectNodeContents(discWord); discWord.style.fontSize = (100 * W * .985 / Math.max(1, all.getBoundingClientRect().width)) + 'px';
-  const i = t.textContent.indexOf('ר'), rg = document.createRange(); rg.setStart(t, i); rg.setEnd(t, i + 1);
-  const rr = rg.getBoundingClientRect(), wr = discWord.getBoundingClientRect();
-  discDx = Math.max(-W * .08, Math.min(W * .08, W / 2 - (rr.left - wr.left + rr.width / 2)));
-};
-fitDisc(); addEventListener('resize', fitDisc); if (document.fonts) document.fonts.ready.then(fitDisc);
 
 const sizeField = () => {
   if (!isDesk()){ fieldWrap.style.height = ''; return; }
@@ -151,11 +140,6 @@ function frame(){
     tHead.style.translate = `0 ${(tp-.5)*-20}vh`;
     tBg.style.transform = `translate3d(0,${(tp-.5)*22}%,0) scale(1.04)`;
     tFg.style.transform = `translate3d(0,${(.5-tp)*8}vw,0)`;
-    /* network: word sinks behind the hiker, layers drift at different speeds */
-    const dr = disc.getBoundingClientRect(); const dp = clamp((vh - dr.top) / (vh + dr.height));
-    discWord.style.transform = `translate3d(${discDx}px,calc(-50% + ${(dp-.5)*12}vh),0)`;
-    discBg.style.transform = `translate3d(0,${(dp-.5)*-6 - 7}%,0) scale(1.18)`;
-    discFg.style.transform = `translate3d(0,${(dp-.5)*-6 - 7}%,0) scale(1.18)`;
   }
 
   if (isDesk()){
@@ -303,8 +287,8 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
       <g strokeWidth=".8" opacity=".55"><path d="M0 70H520M0 175H520M0 280H520M0 385H520M90 0V420M210 0V420M330 0V420M450 0V420" strokeDasharray="2 6" /></g>
       <path d="M40 360C90 330 120 340 150 300S200 220 250 230 320 280 360 230 390 140 440 120 490 90 505 60" strokeWidth="2.2" strokeDasharray="7 7" strokeLinecap="round" />
       <g strokeWidth="1.6"><circle cx="40" cy="360" r="6" /><circle cx="250" cy="230" r="5" /><path d="M499 54l12 12M511 54l-12 12" /></g>
-      <path d="M150 300c-4-10 4-18 10-18s14 8 10 18l-10 14z" strokeWidth="1.6" fill="currentColor" fill-opacity=".18" />
-      <g transform="translate(400 300)" strokeWidth="1.3"><circle r="54" /><circle r="44" strokeDasharray="1.5 4" /><path d="M0-70V70M-70 0H70" strokeWidth=".7" /><path d="M0-62L10-10 0 0-10-10z" fill="currentColor" fill-opacity=".55" /><path d="M0 62L10 10 0 0-10 10z" /><path d="M-40-40l8 4M40-40l-4 8M-40 40l4-8M40 40l-8-4" strokeWidth=".9" /></g>
+      <path d="M150 300c-4-10 4-18 10-18s14 8 10 18l-10 14z" strokeWidth="1.6" fill="currentColor" fillOpacity=".18" />
+      <g transform="translate(400 300)" strokeWidth="1.3"><circle r="54" /><circle r="44" strokeDasharray="1.5 4" /><path d="M0-70V70M-70 0H70" strokeWidth=".7" /><path d="M0-62L10-10 0 0-10-10z" fill="currentColor" fillOpacity=".55" /><path d="M0 62L10 10 0 0-10 10z" /><path d="M-40-40l8 4M40-40l-4 8M-40 40l4-8M40 40l-8-4" strokeWidth=".9" /></g>
       <g strokeWidth=".9" opacity=".7"><path d="M60 120c40-30 90-30 120 0s70 30 100 0" /><path d="M70 140c40-24 80-24 106 0s66 24 96 0" /><path d="M84 160c34-18 66-18 88 0s56 18 82 0" /></g>
     </symbol>
     <symbol id="topo" viewBox="0 0 800 600" fill="none" stroke="currentColor" strokeWidth="1.2">
@@ -349,7 +333,6 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
     <a href="#why">למה דרכי</a>
     <a href="#process">איך זה עובד</a>
     <a href="#field">תוצאות</a>
-    <a href="#network">נטוורקינג</a>
     <a href="#about">נעים להכיר</a>
     <a href="#contact">צור קשר</a>
   </nav>
@@ -362,7 +345,6 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
   <a href="#why">למה דרכי</a>
   <a href="#process">איך זה עובד</a>
   <a href="#field">תוצאות</a>
-  <a href="#network">נטוורקינג</a>
   <a href="#about">נעים להכיר</a>
   <a href="#contact">צור קשר</a>
 </nav>
@@ -435,7 +417,7 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
   <div className="why__grid">
     <div className="why__intro">
       <h2 className="rv">קשה להגיע אליהם.<br /><em>אני כבר שם.</em></h2>
-      <p className="lead rv d1" style={{ color: "hsl(var(--stone))" }}>רוב הציבור החרדי לא רואה טלוויזיה, לא גולש באינטרנט פתוח<br />ולא נחשף למודעות ברשתות. פרסום רגיל פשוט לא מגיע אליו.</p>
+      <p className="lead rv d1" style={{ color: "hsl(var(--stone))" }}>הקהל החרדי צורך תוכן בערוצים משלו,<br />ופרסום רגיל פשוט לא מגיע אליו.</p>
       <div className="chips rv d2">
         <span className="chip"><i><img className="ic3" src="assets/icons/cabin.png" alt="אייקון צימר" aria-hidden="true" loading="lazy" /></i>צימרים ווילות</span>
         <span className="chip"><i><img className="ic3" src="assets/icons/ferris.png" alt="אייקון גלגל ענק" aria-hidden="true" loading="lazy" /></i>אטרקציות ופארקים</span>
@@ -444,7 +426,7 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
       </div>
     </div>
     <div className="why__list">
-      <div className="wi rv"><span className="n">01</span><div><h3>אני בערוצים שהם קוראים</h3><p>הקהל צורך תוכן בערוצי ווטסאפ, בקבוצות ובערוץ בנטפרי<br />(הסינון שדרכו גולש רוב הציבור החרדי). שם אני מפרסם.</p></div></div>
+      <div className="wi rv"><span className="n">01</span><div><h3>אני בערוצים שהם קוראים</h3><p>הקהל צורך תוכן בערוצי ווטסאפ, בקבוצות ובערוץ בנטפרי<br />(אינטרנט מסונן). שם אני מפרסם.</p></div></div>
       <div className="wi rv d1"><span className="n">02</span><div><h3>100,000 עוקבים</h3><p>כל סרטון שאני מעלה יוצא לכל הערוצים יחד:</p><ul className="reach" aria-label="הערוצים">
         <li><img className="ic3" src="assets/icons/whatsapp.png" alt="אייקון ווטסאפ" aria-hidden="true" loading="lazy" />ווטסאפ</li><li><img className="ic3" src="assets/icons/drop.png" alt="אייקון טיפת מים" aria-hidden="true" loading="lazy" />נטפרי</li><li><img className="ic3" src="assets/icons/youtube.png" alt="אייקון יוטיוב" aria-hidden="true" loading="lazy" />יוטיוב</li><li><img className="ic3" src="assets/icons/instagram.png" alt="אייקון אינסטגרם" aria-hidden="true" loading="lazy" />אינסטגרם</li><li><img className="ic3" src="assets/icons/tiktok.png" alt="אייקון טיקטוק" aria-hidden="true" loading="lazy" />טיקטוק</li><li><img className="ic3" src="assets/icons/facebook.png" alt="אייקון פייסבוק" aria-hidden="true" loading="lazy" />פייסבוק</li>
       </ul></div></div>
@@ -514,36 +496,6 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
 </section>
 
 
-<section className="network" id="network">
-  <div className="disc" id="disc">
-    <img className="disc__bg" src="assets/img/network-hiker.jpg" alt="מטייל עם תרמיל על רכס, מביט אל עמק ירוק" loading="lazy" />
-    <div className="disc__word" id="discWord" aria-hidden="true">נטוורקינג</div>
-    <img className="disc__fg" id="discFg" src="assets/img/network-hiker-cut.png" alt="מטייל עומד על רכס" aria-hidden="true" loading="lazy" />
-  </div>
-  <div className="net__body">
-    <svg className="topo" viewBox="0 0 800 600" aria-hidden="true"><use href="#topo" /></svg>
-    <div className="net__intro">
-      <h2 className="net__h rv">יום נטוורקינג<br /><em>בשטח.</em></h2>
-      <p className="lead net__lead rv d1">סיור משותף בשטח עם בעלי עסקים מתחומים שונים, והרבה זמן להכיר, לדבר ולסגור עבודות.</p>
-      <a className="btn btn-rust net__cta rv d2" href="#contact" data-pick="יום נטוורקינג">לשריון מקום ביום הבא</a>
-    </div>
-    <ul className="net__list">
-      <li className="rv"><i><img className="ic3" src="assets/icons/compass.png" alt="אייקון מצפן" aria-hidden="true" loading="lazy" /></i><b>פעם בשבועיים</b><span>בימי שלישי</span></li>
-      <li className="rv d1"><i><img className="ic3" src="assets/icons/clock.png" alt="אייקון שעון" aria-hidden="true" loading="lazy" /></i><b>9:00-17:00</b><span>יום שלם בשטח</span></li>
-      <li className="rv d2"><i><img className="ic3" src="assets/icons/pin.png" alt="אייקון סמן מיקום" aria-hidden="true" loading="lazy" /></i><b>כל פעם במקום אחר</b><span>ברחבי הארץ</span></li>
-      <li className="rv"><i><img className="ic3" src="assets/icons/people.png" alt="אייקון אנשים" aria-hidden="true" loading="lazy" /></i><b>מ-280 ₪ ליום</b><span>בחבילה של 5 ימים</span></li>
-      <li className="rv d1 story"><i><img className="ic3" src="assets/icons/check.png" alt="אייקון וי" aria-hidden="true" loading="lazy" /></i><b>אינסטלטור ויקב</b><span>באחד הימים האחרונים אינסטלטור סגר עבודה עם יקב. עסקה של כ-30,000 ₪.</span></li>
-      <li className="rv d2 story"><i><img className="ic3" src="assets/icons/chat.png" alt="אייקון בועת שיחה" aria-hidden="true" loading="lazy" /></i><b>שף ומשתתף</b><span>באותו יום שף סגר אירוע עם אחד המשתתפים, גם כן סביב 30,000 ₪.</span></li>
-    </ul>
-  </div>
-  <svg className="ccut" viewBox="0 0 1440 250" preserveAspectRatio="none" aria-hidden="true">
-    <path d="M0 70C210 10 420 150 700 120S1150 6 1440 64" fill="none" stroke="hsl(var(--sage))" strokeOpacity=".45" strokeWidth="1.6" vectorEffect="non-scaling-stroke" />
-    <path d="M0 110C220 50 430 190 710 160S1160 46 1440 104" fill="none" stroke="hsl(var(--cream))" strokeOpacity=".45" strokeWidth="1.6" vectorEffect="non-scaling-stroke" />
-    <path d="M0 150C230 90 440 230 720 200S1170 86 1440 144V250H0Z" fill="hsl(var(--cream))" />
-  </svg>
-</section>
-
-
 <section className="about" id="about">
   <svg className="topo" viewBox="0 0 800 600" aria-hidden="true"><use href="#topo" /></svg>
   <svg className="navmap" viewBox="0 0 520 420" aria-hidden="true"><use href="#navmap" /></svg>
@@ -553,7 +505,6 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
       <p className="lead rv d1">מדריך טיולים מוסמך, עשר שנים בשטח.<br />אני מטייל בכל הארץ, מצלם ומספר לקהילה שלי איפה שווה לנפוש.</p>
       <ul className="creds">
         <li className="rv"><span className="ic"><img className="ic3" src="assets/icons/compass.png" alt="אייקון מצפן" aria-hidden="true" loading="lazy" /></span><span><b>מדריך טיולים מוסמך</b><span>בוגר מכללת ירושלים, מכללת וינגייט, מכללת הרצוג והאוניברסיטה העברית</span></span></li>
-        <li className="rv d1"><span className="ic"><img className="ic3" src="assets/icons/mic.png" alt="אייקון מיקרופון" aria-hidden="true" loading="lazy" /></span><span><b>מופיע בתקשורת</b><span className="media"><img src="assets/logos/kan11-mono.svg" alt="כאן 11" loading="lazy" /><img src="assets/logos/reshet13-mono.svg" alt="רשת 13" loading="lazy" /></span></span></li>
       </ul>
       <p className="quote rv">"המטרה שלי פשוטה:<br />שכל משפחה חרדית תכיר את הארץ,<br />ושכל מקום טוב בארץ יכיר את המשפחות האלה."</p>
     </div>
@@ -573,6 +524,8 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
   </div>
 </section>
 
+
+<p className="netline">יש גם יום נטוורקינג לבעלי עסקים בתיירות. <a href="https://wa.me/972547965608?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%99%D7%95%D7%9D%20%D7%94%D7%A0%D7%98%D7%95%D7%95%D7%A8%D7%A7%D7%99%D7%A0%D7%92" target="_blank" rel="noopener">לפרטים בוואטסאפ →</a></p>
 
 <section className="contact" id="contact">
   <svg className="topo" viewBox="0 0 800 600" aria-hidden="true"><use href="#topo" /></svg>
@@ -597,9 +550,9 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
         <div className="dd" id="dd">
           <button type="button" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="ddLbl ddVal"><span id="ddVal" className="ph">בחרו מהרשימה</span><svg><use href="#i-down" /></svg></button>
           <ul role="listbox" aria-labelledby="ddLbl">
-            <li role="option" aria-selected="false">אטרקציה</li><li role="option">מלון או בית הארחה</li><li role="option">צימר או וילה</li><li role="option">מתחם אירוח</li><li role="option">יום נטוורקינג</li><li role="option">אחר</li>
+            <li role="option" aria-selected="false">אטרקציה</li><li role="option">מלון או בית הארחה</li><li role="option">צימר או וילה</li><li role="option">מתחם אירוח</li><li role="option">אחר</li>
           </ul>
-          <input type="hidden" name="type" id="ddInput" value="" />
+          <input type="hidden" name="type" id="ddInput" defaultValue="" />
         </div>
       </div>
       <div className="f"><label htmlFor="f-msg">ספרו לי בקצרה</label><textarea id="f-msg" name="message"></textarea></div>
@@ -614,7 +567,7 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
   <div className="foot">
     <div>
       <a href="#top" className="logo"><img src="assets/img/avatar.jpg" alt="איור של ישראל שפירא" width="44" height="44" /><span><b>ישראל שפירא</b><small>חוקר. מטייל. משפיע.</small></span></a>
-      <p>מקדם צימרים, וילות ואטרקציות מול הציבור החרדי, ומארגן ימי נטוורקינג לבעלי עסקים.</p>
+      <p>מקדם צימרים, וילות ואטרקציות מול הציבור החרדי.</p>
       <div className="socials">
         <a href="https://youtube.com/channel/UCOkbVLgjU1xOhOZoKdm82cA" target="_blank" rel="noopener" aria-label="יוטיוב"><img className="ic3" src="assets/icons/youtube.png" alt="אייקון יוטיוב" aria-hidden="true" loading="lazy" /></a>
         <a href="https://instagram.com/israel_shapira_travels" target="_blank" rel="noopener" aria-label="אינסטגרם"><img className="ic3" src="assets/icons/instagram.png" alt="אייקון אינסטגרם" aria-hidden="true" loading="lazy" /></a>
@@ -624,7 +577,7 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
       </div>
     </div>
     <div><h4>ניווט</h4><ul><li><a href="#why">למה דרכי</a></li><li><a href="#process">איך זה עובד</a></li><li><a href="#field">תוצאות</a></li><li><a href="#about">נעים להכיר</a></li></ul></div>
-    <div><h4>מה אני מציע</h4><ul><li><a href="#process">קידום מקומות תיירות</a></li><li><a href="#network">יום נטוורקינג בשטח</a></li></ul></div>
+    <div><h4>מה אני מציע</h4><ul><li><a href="#process">קידום מקומות תיירות</a></li></ul></div>
     <div><h4>יצירת קשר</h4><ul><li><a href="https://wa.me/972547965608" target="_blank" rel="noopener">ווטסאפ</a></li><li><a href="tel:+972547965608" dir="ltr">054-7965608</a></li><li><a href="mailto:7115039@gmail.com" dir="ltr">7115039@gmail.com</a></li></ul></div>
   </div>
   <div className="legal">
