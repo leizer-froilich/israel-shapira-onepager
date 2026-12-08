@@ -660,10 +660,21 @@ h2.drawn em::after{clip-path:inset(0 0 0 0)}
   .gets__n{font-size:2.2rem;top:18px;left:18px}
 }
 
-/* one line about the networking day, just before contact */
-.netline{margin:0;padding:22px var(--side);text-align:center;background:hsl(var(--paper));color:hsl(var(--stone));font-size:clamp(15px,1.1vw,17px);border-top:1px solid hsl(var(--forest)/.1)}
-.netline a{color:hsl(var(--rust));font-weight:700;white-space:nowrap}
-.netline a:hover{text-decoration:underline}
+/* networking day: rounded banner between about and contact */
+.netban{position:relative;z-index:1;margin-top:var(--sec);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:stretch;min-height:clamp(260px,24vw,360px);border-radius:28px;overflow:hidden;background:hsl(var(--forest));color:hsl(var(--cream));box-shadow:0 30px 60px -30px hsl(var(--deep)/.45)}
+.netban__img{position:relative;min-height:100%}
+.netban__img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;filter:sepia(.08) saturate(.9)}
+.netban__img::after{content:"";position:absolute;inset:0;background:linear-gradient(to left,hsl(var(--forest)/0) 35%,hsl(var(--forest)/.75) 75%,hsl(var(--forest)) 100%)}
+.netban__txt{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;padding:clamp(32px,4vw,64px)}
+.netban__tag{font-size:14px;font-weight:700;letter-spacing:.04em;color:hsl(var(--rust));background:hsl(var(--cream));padding:.35em 1em;border-radius:999px}
+.netban h3{margin:0;font-family:"almoni-tzar","almoni",sans-serif;font-weight:700;font-size:clamp(30px,2.9vw,46px);line-height:1.05;color:hsl(var(--cream))}
+@media (max-width:900px){
+  .netban{grid-template-columns:1fr;border-radius:22px}
+  .netban__img{min-height:0;aspect-ratio:4/3;margin-bottom:-2px}
+  .netban__img::after{background:linear-gradient(to bottom,hsl(var(--forest)/0) 40%,hsl(var(--forest)) 94%)}
+  .netban__txt{padding:6px 26px 30px;align-items:center;text-align:center}
+  .netban h3 br{display:none}
+}
 
 /* WhatsApp: bottom right */
 .wa{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:10px}

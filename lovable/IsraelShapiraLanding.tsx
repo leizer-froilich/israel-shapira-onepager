@@ -526,10 +526,18 @@ $$('[data-pick]').forEach(a => a.addEventListener('click', () => { const li = op
       </div>
     </div>
   </div>
+  <aside className="netban rv" aria-label="יום נטוורקינג">
+    <div className="netban__img"><img src="assets/img/network-day.webp" alt="איור של קבוצת בעלי עסקים בטיול בגליל, לוחצים ידיים" width="960" height="720" loading="lazy" /></div>
+    <div className="netban__txt">
+      <span className="netban__tag">יום נטוורקינג</span>
+      <h3>יש גם יום נטוורקינג <br />לבעלי עסקים בתיירות.</h3>
+      <a className="btn btn-rust" href="https://wa.me/972547965608?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%99%D7%95%D7%9D%20%D7%94%D7%A0%D7%98%D7%95%D7%95%D7%A8%D7%A7%D7%99%D7%A0%D7%92" target="_blank" rel="noopener">לפרטים בוואטסאפ</a>
+    </div>
+  </aside>
 </section>
 
 
-<p className="netline">יש גם יום נטוורקינג לבעלי עסקים בתיירות. <a href="https://wa.me/972547965608?text=%D7%94%D7%99%D7%99%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%99%D7%95%D7%9D%20%D7%94%D7%A0%D7%98%D7%95%D7%95%D7%A8%D7%A7%D7%99%D7%A0%D7%92" target="_blank" rel="noopener">לפרטים בוואטסאפ →</a></p>
+
 
 <section className="contact" id="contact">
   <svg className="topo" viewBox="0 0 800 600" aria-hidden="true"><use href="#topo" /></svg>
